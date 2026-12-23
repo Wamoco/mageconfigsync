@@ -40,7 +40,7 @@ class DiffCommand extends Command
             );
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output)
+    protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $config_adapter = ConfigurationAdapterFactory::create($input->getOption('magento-root'));
 
@@ -105,6 +105,8 @@ class DiffCommand extends Command
                 return 0;
             }
         }
+
+        return 0;
     }
     
     protected function decorateValue($value)

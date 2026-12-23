@@ -32,7 +32,7 @@ class DumpCommand extends Command
             );
     }
 
-    protected function execute(InputInterface $input, OutputInterface $output)
+    protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $config_adapter = ConfigurationAdapterFactory::create($input->getOption('magento-root'));
         $config_yaml = ConfigYaml::build($config_adapter);

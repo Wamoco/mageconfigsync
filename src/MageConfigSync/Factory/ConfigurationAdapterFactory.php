@@ -44,7 +44,7 @@ class ConfigurationAdapterFactory
      * @param null $rootDir
      * @return Magento2Configuration
      */
-    static public function createMagento2Configuration(Magento2 $adapter = null, $rootDir = null)
+    static public function createMagento2Configuration(?Magento2 $adapter = null, $rootDir = null)
     {
         if ($adapter == null) {
             $adapter = self::createMagento2Adapter($rootDir);
@@ -58,7 +58,7 @@ class ConfigurationAdapterFactory
      * @param null $rootDir
      * @return MagentoConfiguration
      */
-    static public function createMagentoConfiguration(Magento $adapter = null, $rootDir = null)
+    static public function createMagentoConfiguration(?Magento $adapter = null, $rootDir = null)
     {
         if ($adapter == null) {
             $adapter = self::createMagentoAdapter($rootDir);
